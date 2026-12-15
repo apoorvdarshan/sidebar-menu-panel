@@ -95,6 +95,14 @@ a {
   padding: 0 5px;
 }
 
+/* The visitor count's line is kept before the count loads, so nothing moves */
+.sidebar_menu .social_media .visits {
+  min-height: 21px;
+  font-size: 14px;
+  line-height: 21px;
+  text-align: center;
+}
+
 #check {
   display: none;
 }
