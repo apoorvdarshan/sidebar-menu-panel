@@ -1,39 +1,32 @@
-# 📸 Sliding Sidebar Panel – CSS Only
+# Sliding sidebar with HTML and CSS
 
-This mini project is a simple and responsive **sidebar navigation panel** built using just **HTML** and **CSS** — no JavaScript involved. Inspired by a photography storefront layout.
+[Open the demo](https://sidebar-menu-panel.apoorvdarshan.com/) and select **☰** in the top left to slide a translucent menu over the photograph. Select **×** to close it. A single checkbox controls both actions, so the menu works with JavaScript disabled.
 
----
+![Preview of the photography sidebar and its navigation links](https://github.com/user-attachments/assets/73b8c609-8faa-4041-8e8a-19059c46036a)
 
-## 🔍 Features
+## Try it locally
 
-- ✅ Smooth sliding sidebar
-- ✅ Pure CSS transitions (no JavaScript)
-- ✅ Responsive design
-- ✅ Minimal, clean UI
-- ✅ Ideal for beginner-level frontend practice
+```sh
+git clone https://github.com/apoorvdarshan/sidebar-menu-panel.git
+cd sidebar-menu-panel
+```
 
----
+Open [index.html](index.html) in a browser. No build step is required. Keep an internet connection for the Font Awesome icons and the Poppins font. The menu and social links point to `#` so you can fill in your own destinations.
 
-## 📸 Preview
+## How the slide works
 
-![sidebar-menu-panel-preview](https://github.com/user-attachments/assets/73b8c609-8faa-4041-8e8a-19059c46036a)
+Both icons sit inside labels with `for="check"`. Clicking either label toggles the hidden checkbox. In [style.css](style.css), the panel starts at `left: -300px`, exactly one panel width offscreen. This rule slides it into view over 0.3 seconds:
 
----
+```css
+#check:checked ~ .sidebar_menu {
+  left: 0;
+}
+```
 
-## 💻 Technologies Used
+The `~` selector matches a later sibling. If you move the menu in [index.html](index.html), keep it after the checkbox and inside the same parent. Two more rules use the same checkbox state to swap the visible icons.
 
-- HTML5
-- CSS3
+The only JavaScript, [visits.js](visits.js), displays the visitor count at the bottom of the hosted demo. It skips local files and localhost.
 
----
-## 📬 Contact
+## Contact
 
-Have feedback or want to collaborate? Feel free to reach out:
-
-- 🔗 [LinkedIn](https://www.linkedin.com/in/apoorvdarshan/)
-- 🐦 [Twitter](https://x.com/apoorvdarshan)
-- 📧 Email: ad13dtu@gmail.com
-
----
-
-## 🌟 If you find this useful, give it a ⭐ and share!
+[LinkedIn](https://www.linkedin.com/in/apoorvdarshan/) · [X / Twitter](https://x.com/apoorvdarshan) · [Email](mailto:ad13dtu@gmail.com)
