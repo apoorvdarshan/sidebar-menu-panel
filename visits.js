@@ -4,7 +4,7 @@
 // read the count). If the count can't be loaded, nothing is shown.
 (function () {
   var VISITS_URL = "https://visits.apoorvdarshan.com/v1/sidebar-menu-panel";
-  var VISIT_DAY_KEY = "visit-day";
+  var VISIT_DAY_KEY = "sidebar-menu-panel:visit-day";
 
   var visitCount = document.getElementById("visitCount");
   if (!visitCount || !window.fetch) return;

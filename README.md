@@ -16,6 +16,8 @@ This mini project is a simple and responsive **sidebar navigation panel** built 
 
 ## 📸 Preview
 
+[Live demo](https://apoorvdarshan.github.io/sidebar-menu-panel/)
+
 ![sidebar-menu-panel-preview](https://github.com/user-attachments/assets/73b8c609-8faa-4041-8e8a-19059c46036a)
 
 ---
