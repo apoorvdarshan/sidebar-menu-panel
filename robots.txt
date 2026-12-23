@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sidebar-menu-panel.apoorvdarshan.com/sitemap.xml
